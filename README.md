@@ -31,6 +31,10 @@ To install:
 So `/switch/aom/` should contain: `aom_nx.nro`, `libmcfandroid.so`,
 `libc++_shared.so`, and `assets/` (with `sk1/` and the `bgm*.ogg` files).
 
+**Nintendo Switch 2:** use `aom_nx2.nro` instead of `aom_nx.nro`, in the same folder with the
+same files, and start it from kaiHEN's Homebrew Menu (hold R while launching a game).
+It runs at 1080p in handheld mode and at the TV's resolution, up to 2160p, when docked.
+
 ### Notes
 
 This will not work in applet/album mode. Use a game override (hold R on a title)
@@ -67,6 +71,10 @@ You're going to need devkitA64 and the following devkitPro packages:
 * `switch-bzip2`
 
 Then `make` (with `DEVKITPRO` set).
+
+For the Switch 2 (`aom_nx2.nro`), build with `make SWITCH2=1`. It needs the ounce-devkit's libounce
+and libkaihen, and the Switch 2 Mesa SDK (`mesa-26.2.7-switch2-horizon-sdk`) in
+`portlibs/switch2` or given with `SWITCH2_MESA=<path>`.
 
 ### Credits
 

@@ -19,6 +19,8 @@ fi
 export DEVKITA64="$DEVKITPRO/devkitA64"
 export PATH="$DEVKITA64/bin:$DEVKITPRO/tools/bin:$PATH"
 
+nro=aom_nx.nro
+case " $* " in *" SWITCH2=1 "*) nro=aom_nx2.nro ;; esac
 make "$@"
 echo
-echo "Built: $(ls -1 aom_nx.nro 2>/dev/null || echo '(no nro -- check errors above)')"
+echo "Built: $(ls -1 $nro 2>/dev/null || echo '(no nro -- check errors above)')"
