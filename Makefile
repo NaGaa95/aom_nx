@@ -18,7 +18,7 @@ endif
 TARGET		:=	aom_nx
 APP_TITLE	:=	Adventure of Mana
 APP_AUTHOR	:=	naga
-APP_VERSION	:=	1.0.4
+APP_VERSION	:=	1.0.5
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
